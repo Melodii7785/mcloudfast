@@ -172,7 +172,7 @@ Her kaydı yukarıdaki tablolara işle, sonra buradan sil. "tema dosyası yok"
 yazan kayıtlar (CI, kurulum, Pages) çoğunlukla mcloudfast'ı ilgilendirmez.
 Spicetify'a özgü olanlar (`hashed class`, `Spicetify bindings`) da öyle.
 
-<!-- mcloud-sync:start since=2026-12-24T11:38:34Z -->
+<!-- mcloud-sync:start since=2026-12-27T10:55:07Z -->
 - 2026-11-06 · [PR #164](https://github.com/mcloudHQ/mcloud/pull/164): Home: every card's text starts level under the artwork, one-line titles (#163) (STATUS.md değişti)
 - 2026-11-06 · [Issue #163](https://github.com/mcloudHQ/mcloud/issues/163): Inconsistent spacing and text alignment on homepage cards
 - 2026-11-06 · [PR #166](https://github.com/mcloudHQ/mcloud/pull/166): Artist and search shelves: the arrows show on hover, as circles of Home's glass (#165) (STATUS.md değişti)
@@ -286,4 +286,8 @@ Spicetify'a özgü olanlar (`hashed class`, `Spicetify bindings`) da öyle.
 - 2026-12-19 · [Issue #266](https://github.com/mcloudHQ/mcloud/issues/266): Visible Windows Controls in Fullscreen
 - 2026-12-23 · [PR #268](https://github.com/mcloudHQ/mcloud/pull/268): Right-click menu: bring back the icons missing from Share and other rows (STATUS.md değişti)
 - 2026-12-23 · [PR #269](https://github.com/mcloudHQ/mcloud/pull/269): Edit details keeps its layout when Spotify shows a message
+- 2026-12-26 · [PR #270](https://github.com/mcloudHQ/mcloud/pull/270): Spicy Lyrics' page no longer gives the window scrollbars
+- 2026-12-26 · [PR #272](https://github.com/mcloudHQ/mcloud/pull/272): Home's card and section text at Apple Music's sizes (STATUS.md değişti)
+- 2026-12-27 · [PR #274](https://github.com/mcloudHQ/mcloud/pull/274): The settings window stays whole when dragged to an edge
+- 2026-12-27 · [PR #271](https://github.com/mcloudHQ/mcloud/pull/271): Album colour: the owner's name no longer flashes in the accent
 <!-- mcloud-sync:end -->
