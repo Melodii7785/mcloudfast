@@ -172,7 +172,7 @@ Her kaydı yukarıdaki tablolara işle, sonra buradan sil. "tema dosyası yok"
 yazan kayıtlar (CI, kurulum, Pages) çoğunlukla mcloudfast'ı ilgilendirmez.
 Spicetify'a özgü olanlar (`hashed class`, `Spicetify bindings`) da öyle.
 
-<!-- mcloud-sync:start since=2026-12-30T11:58:08Z -->
+<!-- mcloud-sync:start since=2027-01-02T11:26:03Z -->
 - 2026-11-06 · [PR #164](https://github.com/mcloudHQ/mcloud/pull/164): Home: every card's text starts level under the artwork, one-line titles (#163) (STATUS.md değişti)
 - 2026-11-06 · [Issue #163](https://github.com/mcloudHQ/mcloud/issues/163): Inconsistent spacing and text alignment on homepage cards
 - 2026-11-06 · [PR #166](https://github.com/mcloudHQ/mcloud/pull/166): Artist and search shelves: the arrows show on hover, as circles of Home's glass (#165) (STATUS.md değişti)
@@ -293,4 +293,5 @@ Spicetify'a özgü olanlar (`hashed class`, `Spicetify bindings`) da öyle.
 - 2026-12-29 · [PR #277](https://github.com/mcloudHQ/mcloud/pull/277): Playlist capsule and "Add to playlist" panel match Apple Music (#275, #276) (STATUS.md değişti)
 - 2026-12-29 · [Issue #275](https://github.com/mcloudHQ/mcloud/issues/275): Odd height and vertical spacing on the playlist "Add" and "Edit" button pill
 - 2026-12-29 · [Issue #276](https://github.com/mcloudHQ/mcloud/issues/276): Style the "Add to playlist" popup search bar, filter pills, and chevron button to match Apple Music
+- 2027-01-01 · [PR #278](https://github.com/mcloudHQ/mcloud/pull/278): Toolbar: Spicetify's update button stands apart from back/forward and Marketplace
 <!-- mcloud-sync:end -->
